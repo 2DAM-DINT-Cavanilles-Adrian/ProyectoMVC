@@ -30,5 +30,4 @@ public class MVC {
         view.setVisible(true);
         
     }
-    
 }
